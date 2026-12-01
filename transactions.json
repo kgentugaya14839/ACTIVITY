@@ -1,0 +1,19 @@
+[
+    {
+        "transaction_id": "T0001",
+        "date": "2026-12-01T09:15:22",
+        "products": [
+            {
+                "product_id": "P001",
+                "product_name": "Keyboard",
+                "price": 750.0,
+                "quantity": 2,
+                "subtotal": 1500.0
+            }
+        ],
+        "subtotal": 1500.0,
+        "discount_rate": 0,
+        "discount": 0.0,
+        "total": 1500.0
+    }
+]
